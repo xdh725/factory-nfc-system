@@ -1,0 +1,308 @@
+{
+  "knowledge_base": {
+    "name": "工厂NFC工具管理系统知识库",
+    "version": "1.0",
+    "description": "集中管理所有技术文档、协议规范、硬件资料等，便于AI快速查阅和参考",
+    "last_updated": "2026-01-28"
+  },
+  "documents": [
+    {
+      "path": "README.md",
+      "title": "知识库总览",
+      "category": "总览",
+      "description": "知识库的总体说明、目录结构、使用场景和快速查找指南",
+      "keywords": ["知识库", "索引", "快速查找", "总览", "入门"],
+      "priority": 5,
+      "for_roles": ["all"],
+      "related_docs": ["INDEX.md"]
+    },
+    {
+      "path": "INDEX.md",
+      "title": "知识库快速索引",
+      "category": "总览",
+      "description": "按分类、场景、关键词组织的快速索引，支持快速定位所需文档",
+      "keywords": ["索引", "查找", "速查", "目录", "分类"],
+      "priority": 5,
+      "for_roles": ["all"],
+      "related_docs": ["README.md"]
+    },
+    {
+      "path": "protocols/nfc-reader-modbus-spec.md",
+      "title": "NFC读卡器MODBUS协议规范",
+      "category": "协议",
+      "description": "基于MODBUS-RTU的NFC读卡器通信协议，包含功能码、寄存器映射、CRC校验、应用示例等",
+      "keywords": [
+        "MODBUS", "RTU", "RS485", "NFC", "协议",
+        "Mifare", "ISO15693", "UHF", "UID",
+        "CRC", "寄存器", "功能码", "通信"
+      ],
+      "priority": 5,
+      "for_roles": ["后端开发", "硬件工程师", "测试工程师"],
+      "related_docs": ["../03-rs485-protocol.md", "../04-nfc-integration.md"]
+    },
+    {
+      "path": "protocols/rs485-protocol.md",
+      "title": "RS485通信协议详解",
+      "category": "协议",
+      "description": "RS485总线通信协议、帧结构、CRC校验算法、Python/C实现代码",
+      "keywords": ["RS485", "串口", "通信", "协议", "CRC", "帧格式"],
+      "priority": 5,
+      "for_roles": ["后端开发", "硬件工程师"],
+      "related_docs": ["protocols/nfc-reader-modbus-spec.md", "hardware/rs485-wiring.md"]
+    },
+    {
+      "path": "protocols/nfc-iso14443a.md",
+      "title": "NFC ISO14443A协议",
+      "category": "协议",
+      "description": "ISO14443A NFC协议规范、防冲突机制、UID格式、标签类型",
+      "keywords": ["ISO14443A", "NFC", "UID", "Mifare", "NTAG", "防冲突"],
+      "priority": 4,
+      "for_roles": ["后端开发", "硬件工程师"],
+      "related_docs": ["protocols/nfc-reader-modbus-spec.md", "hardware/nfc-tags.md"]
+    },
+    {
+      "path": "protocols/custom-protocol.md",
+      "title": "自定义帧协议",
+      "category": "协议",
+      "description": "项目自定义的RS485帧格式、命令集、LED和蜂鸣器控制",
+      "keywords": ["自定义协议", "帧格式", "命令集", "LED", "蜂鸣器"],
+      "priority": 4,
+      "for_roles": ["后端开发", "测试工程师"],
+      "related_docs": ["protocols/rs485-protocol.md"]
+    },
+    {
+      "path": "hardware/nfc-reader.md",
+      "title": "NFC读卡器规格",
+      "category": "硬件",
+      "description": "NFC读卡器技术参数、型号、接口说明、性能指标",
+      "keywords": ["读卡器", "型号", "参数", "接口", "性能"],
+      "priority": 4,
+      "for_roles": ["硬件工程师", "测试工程师"],
+      "related_docs": ["hardware/nfc-tags.md"]
+    },
+    {
+      "path": "hardware/nfc-tags.md",
+      "title": "NFC标签类型",
+      "category": "硬件",
+      "description": "各类NFC标签规格、Mifare/NTAG对比、选型建议、安装方法",
+      "keywords": ["标签", "Mifare", "NTAG", "抗金属", "选型"],
+      "priority": 4,
+      "for_roles": ["硬件工程师", "采购"],
+      "related_docs": ["hardware/nfc-reader.md"]
+    },
+    {
+      "path": "hardware/rs485-wiring.md",
+      "title": "RS485布线规范",
+      "category": "硬件",
+      "description": "RS485总线布线、终端电阻、屏蔽接地、拓扑结构",
+      "keywords": ["布线", "接线", "终端电阻", "屏蔽", "拓扑"],
+      "priority": 5,
+      "for_roles": ["硬件工程师", "运维人员"],
+      "related_docs": ["protocols/rs485-protocol.md"]
+    },
+    {
+      "path": "hardware/edge-gateway.md",
+      "title": "边缘网关配置",
+      "category": "硬件",
+      "description": "树莓派边缘网关配置、RS485驱动、数据转发",
+      "keywords": ["网关", "树莓派", "配置", "驱动"],
+      "priority": 4,
+      "for_roles": ["硬件工程师", "运维人员"],
+      "related_docs": ["hardware/rs485-wiring.md"]
+    },
+    {
+      "path": "hardware/zqwl-ge300b.md",
+      "title": "ZQWL-GE300B配置",
+      "category": "硬件",
+      "description": "ZQWL-GE300B无线串口服务器配置、WiFi设置、TCP模式",
+      "keywords": ["ZQWL", "GE300B", "WiFi", "串口服务器"],
+      "priority": 4,
+      "for_roles": ["硬件工程师", "运维人员"],
+      "related_docs": ["hardware/rs485-wiring.md"]
+    },
+    {
+      "path": "software/local-server.md",
+      "title": "本地服务器架构",
+      "category": "软件",
+      "description": "本地服务器微服务架构、模块划分、数据流设计",
+      "keywords": ["架构", "微服务", "模块", "设计"],
+      "priority": 5,
+      "for_roles": ["后端开发", "架构师"],
+      "related_docs": ["software/database.md", "software/api-reference.md"]
+    },
+    {
+      "path": "software/database.md",
+      "title": "数据库设计",
+      "category": "软件",
+      "description": "PostgreSQL数据库设计、表结构、索引优化、备份恢复",
+      "keywords": ["数据库", "PostgreSQL", "表结构", "SQL"],
+      "priority": 5,
+      "for_roles": ["后端开发", "DBA"],
+      "related_docs": ["software/local-server.md"]
+    },
+    {
+      "path": "software/api-reference.md",
+      "title": "API接口文档",
+      "category": "软件",
+      "description": "RESTful API接口规范、请求响应格式、错误码、认证方式",
+      "keywords": ["API", "REST", "接口", "HTTP", "认证"],
+      "priority": 5,
+      "for_roles": ["后端开发", "前端开发", "测试工程师"],
+      "related_docs": ["software/local-server.md"]
+    },
+    {
+      "path": "software/code-examples.md",
+      "title": "代码示例",
+      "category": "软件",
+      "description": "Python/C代码示例、CRC校验、串口通信、NFC操作",
+      "keywords": ["代码", "示例", "Python", "C语言"],
+      "priority": 4,
+      "for_roles": ["后端开发", "测试工程师"],
+      "related_docs": ["protocols/rs485-protocol.md"]
+    },
+    {
+      "path": "software/nfc-integration.md",
+      "title": "NFC集成方案",
+      "category": "软件",
+      "description": "NFC标签管理、借还工作流、数据加密、异常处理",
+      "keywords": ["NFC", "集成", "借还", "工作流", "加密"],
+      "priority": 5,
+      "for_roles": ["后端开发", "测试工程师"],
+      "related_docs": ["protocols/nfc-reader-modbus-spec.md", "software/code-examples.md"]
+    },
+    {
+      "path": "deployment/installation.md",
+      "title": "安装指南",
+      "category": "部署",
+      "description": "系统安装步骤、环境配置、依赖安装、初始化",
+      "keywords": ["安装", "环境", "配置", "依赖"],
+      "priority": 5,
+      "for_roles": ["运维人员", "DevOps"],
+      "related_docs": ["deployment/configuration.md"]
+    },
+    {
+      "path": "deployment/configuration.md",
+      "title": "配置手册",
+      "category": "部署",
+      "description": "系统配置文件、参数说明、调优建议",
+      "keywords": ["配置", "参数", "优化"],
+      "priority": 5,
+      "for_roles": ["运维人员", "开发人员"],
+      "related_docs": ["deployment/installation.md"]
+    },
+    {
+      "path": "deployment/monitoring.md",
+      "title": "监控告警",
+      "category": "部署",
+      "description": "系统监控方案、Prometheus配置、告警规则",
+      "keywords": ["监控", "告警", "Prometheus", "日志"],
+      "priority": 3,
+      "for_roles": ["运维人员"],
+      "related_docs": ["deployment/configuration.md"]
+    },
+    {
+      "path": "deployment/backup-recovery.md",
+      "title": "备份恢复",
+      "category": "部署",
+      "description": "数据备份策略、恢复流程、灾难恢复",
+      "keywords": ["备份", "恢复", "灾难"],
+      "priority": 4,
+      "for_roles": ["运维人员", "DBA"],
+      "related_docs": ["deployment/configuration.md"]
+    },
+    {
+      "path": "deployment/docker.md",
+      "title": "Docker部署",
+      "category": "部署",
+      "description": "Docker容器化部署、Docker Compose配置",
+      "keywords": ["Docker", "容器", "部署"],
+      "priority": 4,
+      "for_roles": ["运维人员", "DevOps"],
+      "related_docs": ["deployment/installation.md"]
+    },
+    {
+      "path": "troubleshooting/common-issues.md",
+      "title": "常见问题",
+      "category": "故障排查",
+      "description": "常见问题和解决方案、FAQ、troubleshooting指南",
+      "keywords": ["FAQ", "问题", "故障", "解决"],
+      "priority": 5,
+      "for_roles": ["all"],
+      "related_docs": ["troubleshooting/debug-tools.md"]
+    },
+    {
+      "path": "troubleshooting/debug-tools.md",
+      "title": "调试工具",
+      "category": "故障排查",
+      "description": "调试工具使用、日志分析、抓包工具、测试方法",
+      "keywords": ["调试", "工具", "日志", "抓包"],
+      "priority": 4,
+      "for_roles": ["开发人员", "测试工程师"],
+      "related_docs": ["troubleshooting/common-issues.md"]
+    },
+    {
+      "path": "troubleshooting/log-analysis.md",
+      "title": "日志分析",
+      "category": "故障排查",
+      "description": "系统日志分析、错误定位、性能分析",
+      "keywords": ["日志", "分析", "性能", "错误"],
+      "priority": 3,
+      "for_roles": ["运维人员", "开发人员"],
+      "related_docs": ["troubleshooting/debug-tools.md"]
+    },
+    {
+      "path": "troubleshooting/performance.md",
+      "title": "性能优化",
+      "category": "故障排查",
+      "description": "系统性能优化、数据库优化、缓存策略",
+      "keywords": ["性能", "优化", "缓存"],
+      "priority": 3,
+      "for_roles": ["开发人员", "DBA"],
+      "related_docs": ["deployment/configuration.md"]
+    }
+  ],
+  "categories": {
+    "总览": {
+      "description": "知识库总体说明和快速索引",
+      "icon": "📚"
+    },
+    "协议": {
+      "description": "通信协议规范",
+      "icon": "📡"
+    },
+    "硬件": {
+      "description": "硬件设备和配置",
+      "icon": "🔧"
+    },
+    "软件": {
+      "description": "软件开发文档",
+      "icon": "💻"
+    },
+    "部署": {
+      "description": "部署和运维",
+      "icon": "🚀"
+    },
+    "故障排查": {
+      "description": "问题诊断和解决",
+      "icon": "🔍"
+    }
+  },
+  "roles": {
+    "后端开发": "负责服务器端软件开发",
+    "前端开发": "负责Web界面开发",
+    "硬件工程师": "负责硬件选型和配置",
+    "测试工程师": "负责系统测试",
+    "运维人员": "负责部署和运维",
+    "架构师": "负责系统架构设计",
+    "DBA": "负责数据库管理",
+    "采购": "负责硬件采购",
+    "all": "所有角色"
+  },
+  "usage_tips": [
+    "在提问时，明确指定要参考的文档路径",
+    "使用关键词查询：如'根据 INDEX.md 中的RS485协议文档'",
+    "多个文档一起引用，可以综合分析",
+    "先查看 INDEX.md 找到相关文档，再深入阅读",
+    "使用场景化提问，AI会推荐最相关的文档"
+  ]
+}
