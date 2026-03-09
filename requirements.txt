@@ -1,0 +1,2 @@
+# 串口通信（NFC/Modbus 工具依赖）
+pyserial>=3.5
